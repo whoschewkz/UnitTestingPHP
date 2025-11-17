@@ -8,7 +8,7 @@ class ConversionTest extends TestCase
     // Test valid cm_to_m
     public function testCmToMValid() {
         $c = new Conversion();
-        $this->assertEquals(1, $c->cm_to_m(100));
+        $this->assertEquals(1.5, $c->cm_to_m(150));
     }
 
     // Test invalid cm_to_m
